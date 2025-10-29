@@ -1,0 +1,7 @@
+{
+  "name": "Property Records Blockchain System",
+  "description": "A secure, transparent, and tamper-proof property management system to register and verify property records on a simulated blockchain.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
